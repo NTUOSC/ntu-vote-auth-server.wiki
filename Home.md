@@ -1,7 +1,7 @@
 # 配置
 1. 環境變數：`examples/settings.json`[↩](../tree/master/examples/settings.json) 中有環境變數的設置範例，會被 `settings.py`[↩](../tree/master/core/settings.py) 引用，可以手動加入或直接在該檔案的對應位置做修改。**JSON檔並不會被匯入成環境變數。**
 2. 新增管理用使用者： `User`[↩](../tree/master/account/models.py) 內新增一個使用者，設定好它的 type 以在 API 認證時使用 (似乎是可以用 admin 套件但是需要補上蠻多的 code。
-3. 
+3. (待補...
 
 # API 文件
 
@@ -18,6 +18,7 @@
 錯誤訊息可以由 HTTP status code 或錯誤訊息的 reason 得知，在 log 中亦有詳細紀錄可以參考。
 
 # API 端點
+(待補)
 
 ## `api/station/register`
 
